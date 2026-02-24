@@ -1,0 +1,700 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Student main</title>
+  <link rel="stylesheet" href="./assests/css/style.css" />
+  <!-- Bootstrap css -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet" />
+  <!-- font awesome -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" />
+  <link rel="stylesheet"
+    href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:opsz,wght,FILL,GRAD@24,400,0,0&icon_names=space_dashboard" />
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined" />
+  <!-- style -->
+  <link rel="stylesheet" href="./assets/style/other.css">
+  <style>
+
+  </style>
+</head>
+
+<body>
+  <!-- Main Dashboard header -->
+  <section id="msc-main-dashboar-header-section">
+    <div class="msc-main-dashboard-header-section-wrapper">
+      <div class="container-fluid">
+        <div class="row">
+          <!-- Sidebar -->
+          <div class="col-md-3 msc-top-sidebar" style="width: 18%;" id="sidebar">
+            <div class="msc-sidebar">
+              <div class="msc-logo">
+                <a href="#" class="msc-logo-container" style="text-decoration: none;">
+                  <div class="msc-logo-wrapper">
+                    <img src="./assets/img/logo.png" alt="Logo" />
+                  </div>
+                  <span class="msc-logo-text text-decoration-none">Cliniva</span>
+                </a>
+              </div>
+
+              <!-- Close button for mobile -->
+              <div class="d-flex justify-content-end d-md-none">
+                <span class="material-symbols-outlined p-2" id="sidebar-close"
+                  style="cursor: pointer; position: absolute; right: 0; top: 0;">
+                  close
+                </span>
+              </div>
+
+              <div class="msc-dashboard-profile">
+                <div class="msc-profile-img-wrpper">
+                  <img src="https://randomuser.me/api/portraits/women/44.jpg" alt="Admin"
+                    class="msc-profile-img mb-2" />
+                </div>
+                <div class="msc-profile-text">
+                  <span class="msc-profile-name">Sarah Smith</span>
+                  <span class="msc-text-muted">ADMIN</span>
+                </div>
+              </div>
+
+              <nav>
+                <div class="msc-dashboard-sidebar">
+                  <div class="sidebar">
+                    <!-- Menu Items -->
+                    <div class="menu-item">
+                      <div class="menu-header">
+                        <span class="material-symbols-outlined">space_dashboard</span>
+                        <span class="menu-text">Dashboard</span>
+                        <span class="toggle-icon material-symbols-outlined msc-plus-icon">add</span>
+                      </div>
+                      <div class="submenu" id="dashboardSubmenu">
+                        <a href="#" class="submenu-link" data-content="dashboard1"
+                          onclick="event.preventDefault(); showContent('Dashboard 1');">
+                          <p>Dashboard 1</p>
+                        </a>
+                        <a href="#" onclick="event.preventDefault(); showContent('Dashboard 2');">
+                          <p>Dashboard 2</p>
+                        </a>
+
+                        <a href="#">
+                          <p>Doctor Dashboard</p>
+                        </a>
+                        <a href="#">Patient Dashboard</a>
+                      </div>
+                    </div>
+
+                    <div class="menu-item">
+                      <div class="menu-header">
+                        <span class="material-symbols-outlined">event</span>
+                        <span class="menu-text">Appointments</span>
+                        <span class="toggle-icon material-symbols-outlined msc-plus-icon">add</span>
+                      </div>
+                      <div class="submenu">
+                        <a href="#">Upcoming</a>
+                        <a href="#">Past</a>
+                        <a href="#">Cancelled</a>
+                      </div>
+                    </div>
+
+                    <div class="menu-item">
+                      <div class="menu-header">
+                        <span class="material-symbols-outlined">medical_services</span>
+                        <span class="menu-text">Doctor</span>
+                        <span class="toggle-icon material-symbols-outlined  msc-plus-icon">add</span>
+                      </div>
+                      <div class="submenu">
+                        <a href="#">Doctor 1</a>
+                        <a href="#">Doctor 2</a>
+                        <a href="#">Doctor Profile</a>
+                      </div>
+                    </div>
+
+                    <div class="menu-item">
+                      <div class="menu-header">
+                        <span class="material-symbols-outlined">person</span>
+                        <span class="menu-text">Patient</span>
+                        <span class="toggle-icon material-symbols-outlined msc-plus-icon">add</span>
+                      </div>
+                      <div class="submenu">
+                        <a href="#">Patient 1</a>
+                        <a href="#">Patient 2</a>
+                        <a href="#">Patient Profile</a>
+                      </div>
+                    </div>
+
+                    <div class="menu-item">
+                      <div class="menu-header">
+                        <span class="material-symbols-outlined">groups</span>
+                        <span class="menu-text">Staff</span>
+                        <span class="toggle-icon material-symbols-outlined msc-plus-icon">add</span>
+                      </div>
+                      <div class="submenu">
+                        <a href="#">Staff 1</a>
+                        <a href="#">Staff 2</a>
+                        <a href="#">Staff Profile</a>
+                      </div>
+                    </div>
+                  </div>
+                </div>
+              </nav>
+            </div>
+          </div>
+          <!-- Sidebar End -->
+
+          <!-- Top Header -->
+          <div class="col-md-9 msc-top-left-section" style="width: 82%; transition: width 0.3s ease;" id="mainContents">
+            <div class="msc-top-header bg-light" id="msc-top-header-section">
+              <div class="msc-top-header-wrapper">
+                <!-- Left section -->
+                <div class="msc-left-header" style="cursor: pointer;">
+                  <span class="material-symbols-outlined" style="font-size: 24px;" onclick="toggleSidebar()">
+                    format_align_justify
+                  </span>
+                  <div class="msc-logo d-md-none ms-3">
+
+                    <div class="msc-logo-wrapper">
+                      <img src="./assets/img/logo.png" alt="Logo" />
+                    </div>
+                    <span class="msc-logo-text">Cliniva</span>
+                  </div>
+                </div>
+                <!-- Right section -->
+                <div class="msc-right-section">
+                  <div class="msc-right-wrapper d-flex align-items-center gap-3">
+                    <span class="material-symbols-outlined" style="font-size: 16px;">fullscreen</span>
+                    <span class="material-symbols-outlined" style="font-size: 16px;">notifications_active</span>
+                    <div class="msc-profile d-flex align-items-center gap-1">
+                      <span>Topper Girl</span>
+                      <img src="./assets/img/user.jpg" alt="" style="height: 32px; width: 32px; border-radius: 50%;" />
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </div>
+
+
+            <!-- main contnet -->
+            <div class="msc-doctor-dasbord-main-content" id="mainContent" style="margin-top:5rem;">
+
+              <!-- Dashboard 1 Content -->
+              <div class="msc-doctor-dasbord-main-dashboard-content" id="dashboard1Content" style="display: none;">
+                <!-- write here content -->
+                <div class="container msc-student-report-chart-wrapper mt-4">
+                  <div class="row gy-4">
+                    <!-- Attendance Section -->
+                    <div class="col-lg-8 col-12">
+                      <div style="display: flex; flex-direction: column; gap: 0.5rem;">
+                        <div class="msc-student-report-chart-topcard ">
+                          <div class="col-md-8 col-8">
+                            <div class="msc-report-wrapepr">
+                              <h5>Hi, Welcome Rahul Sharma</h5>
+                              <p>Your academic progress is our priority. Stay engaged and excel.</p>
+                              <div class="msc-wrpper-btn">
+                                <button class="btn btn-primary">View Details</button>
+                              </div>
+                            </div>
+                          </div>
+                          <div class="col-md-4 col-4 d-flex justify-content-end align-items-center">
+                            <div class="msc-stu-img-wrapper">
+                              <img src="./assets/img/stuImgs.png" alt="Attendance Icon" />
+
+                            </div>
+                          </div>
+                        </div>
+
+                        <!-- student table report -->
+                        <div class="msc-student-attandance-table-tablebox">
+                          <div class="msc-student-attandance-table-top-report">
+                            <div class="msc-student-attandance-table-top-left-wrapper">
+                              <div class="msc-student-attandance-table-wrapper">
+                                <h6 class="mb-1 msc-student-attandance-table-attdance-title">220 Days</h6>
+                                <small class="msc-student-attandance-table-attdance-sub-title">Total Attendance</small>
+                              </div>
+                              <div class="msc-student-attandance-table-wrapper">
+                                <h6 class="mb-1 msc-student-attandance-table-attdance-title">198 Days</h6>
+                                <small class="msc-student-attandance-table-attdance-sub-title">Present</small>
+                              </div>
+                            </div>
+
+                            <div class="msc-student-attandance-table-filter-option-top">
+                              <select class="form-select form-select-sm msc-student-attandance-table-filter">
+                                <option selected disabled>Month</option>
+                                <option>January</option>
+                                <option>February</option>
+                                <option>March</option>
+                                <option>April</option>
+                                <option>May</option>
+                                <option>June</option>
+                                <option>July</option>
+                                <option>August</option>
+                                <option>September</option>
+                                <option>October</option>
+                                <option>November</option>
+                                <option>December</option>
+                              </select>
+                              <select class="form-select form-select-sm msc-student-attandance-table-filter">
+                                <option selected disabled>Year</option>
+                                <option>2021</option>
+                                <option>2022</option>
+                                <option>2023</option>
+                                <option>2024</option>
+                                <option>2025</option>
+                              </select>
+                            </div>
+                          </div>
+
+                          <div class="msc-student-attandance-table-report-heading" id="reportHeading">
+                            Attendance for Student<span id="currentPeriod"></span>
+                          </div>
+
+                          <div class="">
+                            <table class="table table-bordered table-sm msc-student-attandance-table-table">
+                              <thead class="table-light">
+                                <tr>
+                                  <th>Month</th>
+                                  <th>Total Days</th>
+                                  <th>Days Present</th>
+                                  <th>Days Absent</th>
+                                  <th>Attendance %</th>
+                                </tr>
+                              </thead>
+                              <tbody id="attendanceData">
+                                <tr data-month="January" data-year="2025">
+                                  <td data-label="Month">January</td>
+                                  <td data-label="Total Days">24</td>
+                                  <td data-label="Days Present">20</td>
+                                  <td data-label="Days Absent">4</td>
+                                  <td data-label="Attendance %">83.33%</td>
+                                </tr>
+                              </tbody>
+                            </table>
+                          </div>
+                        </div>
+
+                      </div>
+
+                    </div>
+
+                    <!-- Fee Section -->
+                    <div class="col-lg-4 col-12">
+                      <div class="msc-left-top-fee-header">
+                        <h4 class="mb-4 text-center">Student Fee Report</h4>
+                        <div class="table-responsive">
+                          <table class="table msc-studet-fee-table">
+                            <thead>
+                              <tr>
+                                <th>Fee Type</th>
+                                <th>Amount</th>
+                              </tr>
+                            </thead>
+                            <tbody>
+                              <tr>
+                                <td>
+                                  <div class="msc-studet-fee-type">
+                                    <img src="./assets/img/paisa1.png" alt="Total Fee" class="msc-studet-fee-icon" />
+                                    <span>Total Fee</span>
+                                  </div>
+                                </td>
+                                <td>₹ 10,000</td>
+                              </tr>
+                              <tr class="selected">
+                                <td>
+                                  <div class="msc-studet-fee-type">
+                                    <img src="./assets/img/paisa2.png" alt="Paid Fee" class="msc-studet-fee-icon" />
+                                    <span>Paid Fee</span>
+                                  </div>
+                                </td>
+                                <td>₹ 5,000</td>
+                              </tr>
+                              <tr>
+                                <td>
+                                  <div class="msc-studet-fee-type">
+                                    <img src="https://img.icons8.com/ios-filled/50/combo-chart.png" alt="Pending Fee"
+                                      class="msc-studet-fee-icon" />
+                                    <span>Pending Fee</span>
+                                  </div>
+                                </td>
+                                <td>₹ 300</td>
+                              </tr>
+                            </tbody>
+                          </table>
+                        </div>
+                      </div>
+
+                    </div>
+                  </div>
+                  <!-- =================Attendance Section -->
+                  <div class="mt-4 msc-student-attandance-header-wrapper ">
+                    <div class="mb-4 msc-attandance-wrapper-main">
+                      <div class="msc-student-attandance-head row align-items-center">
+                        <div class="col-md-4 col-8 mb-3">
+                          <h5 class="msc-title">Student Attendance Report</h5>
+                        </div>
+
+                        <!-- Right-side Filter Icon -->
+                        <!-- Filter Button -->
+                        <div class="col-md-8 col-4 mb-3 text-md-end text-start">
+                          <button class="btn msc-btn-primary" data-bs-toggle="modal" data-bs-target="#filterModal">
+                            <i class="fas fa-filter"></i> Filter
+                          </button>
+                        </div>
+
+                        <!-- Filter Modal -->
+                        <div class="modal fade" id="filterModal" tabindex="-1" aria-labelledby="filterModalLabel"
+                          aria-hidden="true">
+                          <div class="modal-dialog modal-dialog-centered">
+                            <div class="modal-content p-3">
+                              <div class="modal-header">
+                                <h5 class="modal-title" id="filterModalLabel"><i
+                                    class="fas fa-sliders-h me-2"></i>Filter Attendance</h5>
+                                <button type="button" class="btn-close" data-bs-dismiss="modal"
+                                  aria-label="Close"></button>
+                              </div>
+
+                              <div class="modal-body">
+                                <div class="msc-modol-sutduent-body">
+                                  <!-- Month -->
+                                  <div class="mb-3">
+                                    <label for="attendanceMonth" class="form-label"><i
+                                        class="fas fa-calendar-alt me-2"></i>Month</label>
+                                    <select id="attendanceMonth" class="form-select msc-filter">
+                                      <option selected disabled>Select Month</option>
+                                      <option>January</option>
+                                      <option>February</option>
+                                      <option>March</option>
+                                      <option>April</option>
+                                      <option>May</option>
+                                      <option>June</option>
+                                      <option>July</option>
+                                      <option>August</option>
+                                      <option>September</option>
+                                      <option>October</option>
+                                      <option>November</option>
+                                      <option>December</option>
+                                    </select>
+                                  </div>
+
+                                  <!-- Year -->
+                                  <div class="mb-3">
+                                    <label for="attendanceYear" class="form-label"><i
+                                        class="fas fa-calendar me-2"></i>Year</label>
+                                    <select id="attendanceYear" class="form-select msc-filter">
+                                      <option selected disabled>Select Year</option>
+                                      <option>2023</option>
+                                      <option>2024</option>
+                                      <option>2025</option>
+                                    </select>
+                                  </div>
+
+                                  <!-- Period -->
+                                  <div class="mb-3">
+                                    <label for="attendancePeriod" class="form-label"><i
+                                        class="fas fa-clock me-2"></i>Period</label>
+                                    <select id="attendancePeriod" class="form-select msc-filter">
+                                      <option selected disabled>Select Period</option>
+                                      <option>Morning</option>
+                                      <option>Afternoon</option>
+                                      <option>Full Day</option>
+                                    </select>
+                                  </div>
+                                </div>
+
+                              </div>
+
+                              <div class="modal-footer">
+                                <button type="button" id="applyFiltersBtn" class="btn msc-filter-btn">OK</button>
+                              </div>
+                            </div>
+                          </div>
+                        </div>
+                      </div>
+                      <div class="row mt-4 text-center">
+                        <div class="col-md-3 col-6">
+                          <div class="msc-student-profile-badge">
+                            <i class="fas fa-calendar-check"></i>
+                            <span>13 Days</span>
+                            <small>Total Attendance</small>
+                          </div>
+                        </div>
+                        <div class="col-md-3 col-6">
+                          <div class="msc-student-profile-badge">
+                            <i class="fas fa-clock"></i>
+                            <span>7 Days</span>
+                            <small>Late Attendance</small>
+                          </div>
+                        </div>
+                        <div class="col-md-3 col-6">
+                          <div class="msc-student-profile-badge">
+                            <i class="fas fa-hourglass-half"></i>
+                            <span>1 Day</span>
+                            <small>Undertime</small>
+                          </div>
+                        </div>
+                        <div class="col-md-3 col-6">
+                          <div class="msc-student-profile-badge">
+                            <i class="fas fa-times-circle"></i>
+                            <span>2 Days</span>
+                            <small>Total Absent</small>
+                          </div>
+                        </div>
+                      </div>
+                    </div>
+
+                    <!-- Fee Section -->
+                    <div class="mt-4 msc-attandance-wrapper-main">
+                      <div class="mb-4">
+                        <div class="row msc-student-fee-header ">
+                          <div class="col-md-6 col-8  mb-3">
+                            <h5 class="msc-fee-title">Student Fee Details</h5>
+                          </div>
+
+                          <!-- Right side Filter Button -->
+                          <div class="col-md-6 col-4 mb-3 text-md-end text-start">
+                            <button class="btn msc-btn-primary" data-bs-toggle="modal" data-bs-target="#filterModal">
+                              <i class="fas fa-filter me-2"></i>Filter
+                            </button>
+                          </div>
+                        </div>
+                        <!-- Modal Outside -->
+                        <div class="modal fade" id="filterModal" tabindex="-1" aria-labelledby="filterModalLabel"
+                          aria-hidden="true">
+                          <div class="modal-dialog modal-dialog-centered">
+                            <div class="modal-content p-3">
+                              <div class="modal-header">
+                                <h5 class="modal-title" id="filterModalLabel"><i
+                                    class="fas fa-sliders-h me-2"></i>Filter Attendance</h5>
+                                <button type="button" class="btn-close" data-bs-dismiss="modal"
+                                  aria-label="Close"></button>
+                              </div>
+
+                              <div class="modal-body">
+                                <div class="msc-modol-sutduent-body row g-3">
+                                  <!-- Month -->
+                                  <div class="col-md-6">
+                                    <label for="attendanceMonth" class="form-label"><i
+                                        class="fas fa-calendar-alt me-2"></i>Month</label>
+                                    <select id="attendanceMonth" class="form-select msc-filter">
+                                      <option selected disabled>Select Month</option>
+                                      <option>January</option>
+                                      <option>February</option>
+                                      <option>March</option>
+                                      <option>April</option>
+                                      <option>May</option>
+                                      <option>June</option>
+                                      <option>July</option>
+                                      <option>August</option>
+                                      <option>September</option>
+                                      <option>October</option>
+                                      <option>November</option>
+                                      <option>December</option>
+                                    </select>
+                                  </div>
+
+                                  <!-- Year -->
+                                  <div class="col-md-6">
+                                    <label for="attendanceYear" class="form-label"><i
+                                        class="fas fa-calendar me-2"></i>Year</label>
+                                    <select id="attendanceYear" class="form-select msc-filter">
+                                      <option selected disabled>Select Year</option>
+                                      <option>2023</option>
+                                      <option>2024</option>
+                                      <option>2025</option>
+                                    </select>
+                                  </div>
+                                </div>
+                              </div>
+
+                              <div class="modal-footer">
+                                <button type="button" id="applyFiltersBtn" class="btn msc-filter-btn">OK</button>
+                              </div>
+                            </div>
+                          </div>
+                        </div>
+
+                        <!-- Fee Stats -->
+                        <div class="row mt-4 text-center">
+                          <div class="col-md-3 col-6">
+                            <div class="msc-student-fee-badge">
+                              <i class="fas fa-wallet"></i>
+                              <span>₹30,000</span>
+                              <small>Total Fee</small>
+                            </div>
+                          </div>
+                          <div class="col-md-3 col-6">
+                            <div class="msc-student-fee-badge">
+                              <i class="fas fa-rupee-sign"></i>
+                              <span>₹20,000</span>
+                              <small>Paid Fee</small>
+                            </div>
+                          </div>
+                          <div class="col-md-3 col-6">
+                            <div class="msc-student-fee-badge">
+                              <i class="fas fa-exclamation-circle"></i>
+                              <span>₹10,000</span>
+                              <small>Pending Fee</small>
+                            </div>
+                          </div>
+                          <div class="col-md-3 col-6">
+                            <div class="msc-student-fee-badge">
+                              <i class="fas fa-file-invoice-dollar"></i>
+                              <small>View Records</small>
+                              <span><button class="btn msc-btn-primary btn-sm">Payment History</button></span>
+                            </div>
+                          </div>
+                        </div>
+                      </div>
+                    </div>
+
+
+                  </div>
+                </div>
+
+              </div>
+
+              <!-- Dashboard 2 Content (fetched from external file) -->
+              <div class="msc-doctor-dasbord-main-dashboard-content" id="dashboard2Content" style="display: none;">
+                <!-- Loaded via fetch when user clicks Dashboard 2 -->
+              </div>
+
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Bootstrap JS -->
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+  <!-- humburger click -->
+  <script>
+    let isCollapsed = false;
+
+    function toggleSidebar() {
+      const sidebar = document.getElementById("sidebar");
+      const mainContent = document.getElementById("mainContent");
+
+      const isWideScreen = window.innerWidth > 1024;
+      if (isWideScreen) {
+        isCollapsed = !isCollapsed;
+        sidebar.classList.toggle("collapsed", isCollapsed);
+        mainContent.classList.toggle("expanded", isCollapsed);
+      } else {
+        // On small screens, toggle full sidebar as drawer
+        sidebar.classList.toggle("active");
+      }
+    }
+  </script>
+  <!-- side bar -->
+  <script>
+    document.addEventListener("DOMContentLoaded", function () {
+      const headers = document.querySelectorAll(".menu-header");
+      const sidebar = document.querySelector(".msc-sidebar");
+      const hamburger = document.querySelector(".msc-left-header");
+      const closeBtn = document.getElementById("sidebar-close");
+
+      // Sidebar toggle for mobile
+      hamburger.addEventListener("click", function () {
+        sidebar.classList.toggle("active");
+      });
+
+      // Close button (mobile)
+      if (closeBtn) {
+        closeBtn.addEventListener("click", function () {
+          sidebar.classList.remove("active");
+        });
+      }
+
+      // Submenu toggle
+      headers.forEach(header => {
+        header.addEventListener("click", () => {
+          const submenu = header.nextElementSibling;
+          const icon = header.querySelector(".toggle-icon");
+
+          document.querySelectorAll(".submenu").forEach(s => {
+            if (s !== submenu) {
+              s.style.display = "none";
+              s.previousElementSibling.querySelector(".toggle-icon").textContent = "add";
+            }
+          });
+
+          if (submenu.style.display === "block") {
+            submenu.style.display = "none";
+            icon.textContent = "add";
+          } else {
+            submenu.style.display = "block";
+            icon.textContent = "remove";
+          }
+        });
+      });
+    });
+
+    function showContent(page) {
+      const dashboard1 = document.getElementById('dashboard1Content');
+      const dashboard2 = document.getElementById('dashboard2Content');
+
+      if (page === 'Dashboard 1') {
+        dashboard1.style.display = 'block';
+        dashboard2.style.display = 'none';
+      } else if (page === 'Dashboard 2') {
+        dashboard1.style.display = 'none';
+        // Fetch content for Dashboard 2 from an external file
+        fetch('dashboard2.html')
+          .then(response => {
+            if (!response.ok) {
+              throw new Error('Failed to load Dashboard 2');
+            }
+            return response.text();
+          })
+          .then(html => {
+            dashboard2.innerHTML = html;
+            dashboard2.style.display = 'block';
+          })
+          .catch(error => {
+            dashboard2.innerHTML = `<p>Error: ${error.message}</p>`;
+            dashboard2.style.display = 'block';
+          });
+      }
+    }
+
+    // Show Dashboard 1 content by default on page load
+    window.onload = function () {
+      showContent('Dashboard 1'); // Default show Dashboard 1 content
+    };
+  </script>
+
+  <!-- chart attandance -->
+  <script>
+    document.addEventListener('DOMContentLoaded', function () {
+      var tooltipTriggerList = [].slice.call(document.querySelectorAll('[data-bs-toggle="tooltip"]'))
+      tooltipTriggerList.map(function (tooltipTriggerEl) {
+        return new bootstrap.Tooltip(tooltipTriggerEl)
+      })
+    });
+  </script>
+
+  <script>
+    document.getElementById("applyFiltersBtn").addEventListener("click", function () {
+      // Get selected values
+      const month = document.getElementById("attendanceMonth").value;
+      const year = document.getElementById("attendanceYear").value;
+      const period = document.getElementById("attendancePeriod").value;
+
+      // Optional: Apply logic to filter data here
+      console.log("Filters applied:", { month, year, period });
+
+      // Close the modal programmatically
+      const modal = bootstrap.Modal.getInstance(document.getElementById('filterModal'));
+      modal.hide();
+    });
+  </script>
+
+
+  <!-- student table -->
+
+
+
+  <!-- table att -->
+
+</body>
+
+</html>

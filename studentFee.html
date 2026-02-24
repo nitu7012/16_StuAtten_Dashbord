@@ -1,0 +1,288 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Student Fee Page</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+    <style>
+        .msc-student-fee-wrapper-card {
+            border-radius: 15px;
+            padding: 20px;
+            color: #fff;
+            box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+        }
+
+        .msc-student-fee-wrapper-total {
+            background: #0379BE;
+        }
+
+        .msc-student-fee-wrapper-paid {
+            background: #28a745;
+        }
+
+        .msc-student-fee-wrapper-pending {
+            background: #ffc107;
+        }
+
+        .msc-student-fee-wrapper-warning {
+            background: #dc3545;
+        }
+
+        .msc-student-fee-wrapper-status-badge {
+            font-size: 0.85rem;
+            padding: 5px 10px;
+            border-radius: 20px;
+        }
+
+        .msc-student-info-status {
+            color: red;
+            font-weight: bold;
+        }
+
+        .msc-student-info-warning {
+            background: #ffe6e6;
+            border-left: 5px solid #dc3545;
+            padding: 10px;
+            font-size: 0.9rem;
+            margin-bottom: 10px;
+        }
+
+        .msc-student-info-section {
+            background: #fff;
+            padding: 20px;
+            border-radius: 12px;
+            box-shadow: 0 0 10px rgba(0, 0, 0, 0.05);
+            margin-bottom: 20px;
+        }
+
+        .msc-pymnet-wrapper {
+            box-shadow: 0 0 10px rgba(0, 0, 0, 0.05);
+            padding: 20px;
+            border-color: #fff;
+            border-radius: 10px;
+        }
+
+        .msc-payment-header {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            margin-bottom: 15px;
+            padding: 10px;
+            border-color: #fff;
+            border-radius: 10px;
+        }
+
+        .msc-payment-header h4 {
+            margin: 0;
+        }
+
+        .msc-payment-header .msc-filter-export {
+            display: flex;
+            gap: 10px;
+        }
+
+        .msc-fee-table td,
+        .msc-fee-table th {
+            vertical-align: middle;
+            padding: 15px;
+            box-shadow: 0 0 10px rgba(0, 0, 0, 0.05);
+            border-radius: 10px;
+        }
+
+        .msc-fee-table {
+            box-shadow: 0 0 10px rgba(0, 0, 0, 0.05);
+            padding: 10px;
+            border-radius: 10px;
+            border-collapse: separate;
+            border-spacing: 0;
+            overflow: hidden;
+            border: 1px solid #dee2e6;
+            background-color: #fff;
+        }
+
+        .msc-fee-table tbody td,
+        .msc-fee-table thead th,
+        .msc-fee-table tr {
+            border: none !important;
+        }
+
+        .msc-fee-fitler-wrapper {
+            border: 1px solid black;
+        }
+
+        .msc-fee-fitler-wrapper:focus {
+            box-shadow: none;
+            border: 2px solid black;
+        }
+
+        @media (max-width: 576px) {
+
+            .msc-fee-table th,
+            .msc-fee-table td {
+                font-size: 0.75rem;
+                padding: 8px 6px;
+                white-space: nowrap;
+            }
+
+            .msc-fee-table .w-month {
+                width: 30%;
+            }
+
+            .msc-fee-table .w-amount {
+                width: 20%;
+            }
+
+            .msc-fee-table .w-status {
+                width: 25%;
+            }
+
+            .msc-fee-table .w-action {
+                width: 25%;
+            }
+        }
+    </style>
+</head>
+
+<body>
+    <div class="container py-5 msc-student-fee-wrapper">
+        <div class="row justify-content-center">
+            <!-- Left Section -->
+            <div class="col-lg-8">
+                <!-- Summary Cards -->
+                <div class="row g-4 mb-5">
+                    
+                    <div class="col-md-6 col-lg-3">
+                        <div class="msc-student-fee-wrapper-card msc-student-fee-wrapper-total">
+                            <h5>Total Fee</h5>
+                            <h3>₹25,000</h3>
+                        </div>
+                    </div>
+                    <div class="col-md-6 col-lg-3">
+                        <div class="msc-student-fee-wrapper-card msc-student-fee-wrapper-paid">
+                            <h5>Paid</h5>
+                            <h3>₹15,000</h3>
+                        </div>
+                    </div>
+                    <div class="col-md-6 col-lg-3">
+                        <div class="msc-student-fee-wrapper-card msc-student-fee-wrapper-pending">
+                            <h5>Pending</h5>
+                            <h3>₹8,000</h3>
+                        </div>
+                    </div>
+                    <div class="col-md-6 col-lg-3">
+                        <div class="msc-student-fee-wrapper-card msc-student-fee-wrapper-warning">
+                            <h5>Warning</h5>
+                            <h3>₹2,000</h3>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- pyemtn history -->
+                <div class="msc-pymnet-wrapper">
+                    <!-- Payment History Header -->
+                    <div class="msc-payment-header">
+                        <h4>Payment History</h4>
+                        <div class="msc-filter-export">
+                            <select class="form-select form-select-sm msc-fee-fitler-wrapper" aria-label="Select Year">
+                                <option selected>2025</option>
+                                <option>2024</option>
+                                <option>2023</option>
+                            </select>
+                            <button class="btn btn-sm btn-outline-secondary">Export</button>
+                        </div>
+                    </div>
+
+                    <!-- Payment History Table -->
+                    <div class="table-responsive">
+                        <table class="table  msc-fee-table">
+                            <thead class="table-light">
+                                <tr>
+                                    <th>Month</th>
+                                    <th>Amount</th>
+                                    <th>Status</th>
+                                    <th>Action</th>
+                                </tr>
+                            </thead>
+                            <tbody>
+                                <tr class="">
+                                    <td>January</td>
+                                    <td>₹2,000</td>
+                                    <td><span
+                                            class="msc-student-fee-wrapper-status-badge bg-success text-white">Paid</span>
+                                    </td>
+                                    <td><button class="btn btn-outline-secondary btn-sm">View</button></td>
+                                </tr>
+                                <tr class="">
+                                    <td>February</td>
+                                    <td>₹2,000</td>
+                                    <td><span
+                                            class="msc-student-fee-wrapper-status-badge bg-danger text-white">Pending</span>
+                                    </td>
+                                    <td><button class="btn btn-primary btn-sm">Pay Now</button></td>
+                                </tr>
+                                <tr class="">
+                                    <td>March</td>
+                                    <td>₹2,000</td>
+                                    <td><span
+                                            class="msc-student-fee-wrapper-status-badge bg-success text-white">Paid</span>
+                                    </td>
+                                    <td><button class="btn btn-outline-secondary btn-sm">View</button></td>
+                                </tr>
+                                <tr class="">
+                                    <td>April</td>
+                                    <td>₹2,000</td>
+                                    <td><span
+                                            class="msc-student-fee-wrapper-status-badge bg-danger text-white">Pending</span>
+                                    </td>
+                                    <td><button class="btn btn-primary btn-sm">Pay Now</button></td>
+                                </tr>
+                                <tr class="">
+                                    <td>May</td>
+                                    <td>₹2,000</td>
+                                    <td><span
+                                            class="msc-student-fee-wrapper-status-badge bg-success text-white">Paid</span>
+                                    </td>
+                                    <td><button class="btn btn-outline-secondary btn-sm">View</button></td>
+                                </tr>
+                            </tbody>
+                        </table>
+                    </div>
+                </div>
+
+
+            </div>
+
+            <!-- Right Section -->
+
+            <div class="col-lg-4">
+                <div class="msc-student-info-section">
+                    <h5 class="msc-student-info-title">
+                        Fees Status <span class="msc-student-info-status text-danger">Pending</span>
+                    </h5>
+
+                    <div class="msc-student-info-warning">
+                        <strong>⚠ Important:</strong> Please ensure the fee payment is completed before <strong>October
+                            16, 2022</strong>. Late payment will result in automatic rejection of your application.
+                    </div>
+
+                    <p><strong>Enrolled Course:</strong> MSc. Computer Science</p>
+                    <p><strong>Total Course Fee:</strong> ₹40,000</p>
+                    <p><strong>Amount Paid:</strong> ₹0 of ₹40,000</p>
+                    <p><strong>Current Status:</strong> <span class="msc-student-info-status text-danger">Not
+                            Paid</span></p>
+                    <p><strong>Payment Method:</strong> Not Available</p>
+
+                    <div class="d-grid gap-2 mt-3">
+                        <button class="btn btn-outline-secondary" disabled>View Payment Receipt</button>
+                        <button class="btn btn-secondary" disabled>Create Student Account</button>
+                    </div>
+                </div>
+            </div>
+
+        </div>
+    </div>
+</body>
+
+</html>

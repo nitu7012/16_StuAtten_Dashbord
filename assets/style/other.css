@@ -1,0 +1,1162 @@
+/* side bar start */
+.msc-top-header-wrapper {
+    display: flex;
+    align-items: center;
+}
+
+.msc-sidebar {
+    min-height: 100vh;
+    background-color: white;
+    padding: 1rem;
+    box-shadow: 2px 0 5px rgba(0, 0, 0, 0.05);
+}
+
+.msc-logo {
+    margin-left: 1rem;
+}
+
+.msc-logo-wrapper img {
+    width: 100%;
+}
+
+.msc-logo-text {
+    font-size: 24px;
+}
+
+.msc-logo-container {
+    display: flex;
+    align-items: center;
+    gap: 10px !important;
+}
+
+.msc-dashboard-profile {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    width: 100%;
+    margin-top: 1rem;
+}
+
+.msc-profile-img-main {
+    width: 40%;
+}
+
+.msc-profile-img-wrpper {
+    width: 40px;
+}
+
+.msc-profile-img {
+    width: 100%;
+    border-radius: 10px;
+    padding: 2px;
+
+}
+
+.msc-profile-text {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+.msc-profile-name {
+    font-size: 14px;
+    font-weight: 600;
+}
+
+.msc-text-muted {
+    font-size: 11px;
+}
+
+.msc-dashboar-content {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+
+}
+
+.msc-main-text {
+    display: flex;
+    gap: 10px;
+    text-decoration: none;
+    align-items: center;
+    color: black;
+    font-size: 14px;
+    font-weight: 400;
+}
+
+.msc-icon {
+    font-size: 20px;
+    font-weight: 400;
+}
+
+.msc-dashboard-sidebar {
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+    margin-top: 1rem;
+}
+
+.form-control {
+    width: 25% !important;
+}
+
+/* side bar end */
+/* top header start */
+.msc-top-header {
+    width: 100%;
+    box-shadow: 2px 0 5px rgba(0, 0, 0, 0.05);
+    padding: 1rem;
+    margin: 0;
+}
+
+.msc-top-header-wrapper {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    width: 100%;
+}
+
+.msc-profile {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    padding-bottom: 8px;
+}
+
+.msc-profile img {
+    width: 20px;
+    border-radius: 50%;
+}
+
+.msc-right-wrapper {
+    display: flex;
+    align-items: center;
+    gap: 16px;
+}
+
+/* content header */
+#msc-content-header {
+    width: 100%;
+    box-shadow: 2px 0 5px rgba(0, 0, 0, 0.05);
+    padding: 1rem;
+    margin-top: 3rem;
+}
+
+.msc-left-content {
+    display: flex;
+    align-items: center;
+    gap: 20px;
+    width: 100%;
+}
+
+.msc-left-icon {
+    font-size: 24px;
+    color: black;
+    background-color: rgb(173, 223, 239);
+    padding: 8px;
+    border-radius: 30%;
+    box-shadow: 2px 2px 2px rgb(173, 223, 239);
+}
+
+.msc-heading {
+    font-size: 12px !important;
+}
+
+.msc-icons {
+    font-size: 16px;
+}
+
+.menu-item {
+    margin-bottom: 10px;
+}
+
+.material-symbols-outlined {
+    font-size: 20px !important;
+}
+
+.menu-header {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    background: #fff;
+    padding: 10px;
+    border-radius: 8px;
+    cursor: pointer;
+    transition: background 0.3s ease;
+}
+
+.menu-header:hover {
+    background: #eaeef5;
+}
+
+.menu-text {
+    flex-grow: 1;
+    margin-left: 10px;
+}
+
+.submenu {
+    display: none;
+    flex-direction: row;
+    padding: 5px 20px;
+    animation: slideDown 0.3s ease forwards;
+}
+
+.submenu a {
+    font-size: 14px;
+    color: #333;
+    padding: 5px 0;
+    text-decoration: none;
+    transition: all 0.3s ease;
+}
+
+.submenu a:hover {
+    color: #007bff;
+}
+
+.msc-logo a {
+    text-transform: none !important;
+    color: #000;
+}
+
+@keyframes slideDown {
+    from {
+        opacity: 0;
+        transform: translateY(-10px);
+    }
+
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+/* chng fix  sidebar and top header*/
+.msc-sidebar {
+    position: fixed;
+}
+
+#msc-top-header-section {
+    position: fixed;
+    top: 0;
+    z-index: 5;
+    right: 0;
+    height: 60px;
+    width: calc(100% - 18%);
+}
+
+.msc-other-content-wrapper {
+    overflow-y: auto;
+    transition: margin-left 0.3s ease;
+    margin-top: 4rem;
+    width: 100%;
+}
+
+/* Collapse layout styles */
+#sidebar {
+    width: 18% !important;
+    transition: width 0.3s ease;
+}
+
+#sidebar.collapsed {
+    width: 10% !important;
+    transition: width 0.3s ease;
+}
+
+#sidebar.collapsed .msc-logo-wrapper {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    width: 100%;
+}
+
+#sidebar.collapsed .msc-logo-container {
+    justify-content: flex-start !important;
+}
+
+#sidebar.collapsed .msc-logo-text {
+    display: none !important;
+}
+
+#sidebar.collapsed .menu-text,
+#sidebar.collapsed .msc-profile-text,
+#sidebar.collapsed .msc-plus-icon,
+#sidebar.collapsed .msc-profile-img {
+    display: none !important;
+}
+
+/* Main content expand */
+#mainContent.expanded {
+    width: 90% !important;
+    transition: width 0.3s ease;
+}
+
+/* ====================================student attandance */
+.msc-student-attandance-header-wrapper {
+    overflow-x: hidden;
+}
+
+.msc-student-attandance-head {
+    display: flex;
+    align-items: flex-end;
+    justify-content: space-between;
+}
+
+.msc-student-profile-badge {
+    border-radius: 12px;
+    padding: 15px;
+    background-color: #f1f3f5;
+    font-weight: 500;
+    text-align: center;
+    border-top: 4px solid;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    gap: 0.5rem;
+    box-shadow: 0 0 8px rgba(0, 0, 0, 0.1);
+}
+
+.msc-title,
+.msc-fee-title {
+    font-size: 16px;
+    font-weight: 600;
+}
+
+.msc-filter-select {
+    box-shadow: none !important;
+    border: 1px solid black;
+    width: 150px;
+}
+
+.msc-student-profile-badge span {
+    font-size: 16px;
+    font-weight: 700;
+}
+
+.msc-student-profile-badge i {
+    font-size: 30px;
+    color: #0379BE;
+}
+
+.msc-student-fee-badge {
+    border-radius: 10px;
+    padding: 15px;
+    box-shadow: 0 0 8px rgba(0, 0, 0, 0.1);
+    background: #fff;
+    border-top: 4px solid;
+    transition: 0.3s ease;
+}
+
+.msc-student-fee-badge i {
+    font-size: 24px;
+    display: block;
+    margin-bottom: 8px;
+}
+
+.msc-student-fee-badge span {
+    display: block;
+    font-weight: bold;
+    font-size: 18px;
+}
+
+.msc-student-fee-badge small {
+    display: block;
+    font-size: 16px;
+    color: #555;
+    font-weight: 400;
+}
+
+.msc-btn-primary {
+    background-color: #121335;
+    color: white;
+}
+
+.msc-btn-primary:hover {
+    border: 1px solid #121335;
+    color: #121335;
+    background: #fff;
+}
+
+.msc-filter-label,
+.msc-fee-select-label {
+    font-weight: 600;
+    font-size: 0.875rem;
+    background: #e7f1ff;
+    padding: 5px 10px;
+    display: inline-block;
+    margin-bottom: 5px;
+}
+
+.msc-fee-filter {
+    width: 130px;
+
+}
+
+.msc-attandance-wrapper-main {
+    box-shadow: rgba(99, 99, 99, 0.2) 0px 2px 8px 0px;
+    background-color: #fff;
+    padding: 20px;
+    border-radius: 15px;
+}
+
+.msc-filter-select,
+.msc-fee-filter {
+    border: 1px solid #777;
+    border-radius: 5px;
+    padding: 6px 10px;
+}
+
+.msc-fee-filter:focus {
+    box-shadow: none;
+    border: 1px solid black;
+}
+
+.msc-doctor-dasbord-main-dashboard-content {
+    background-color: #f5f7ff;
+    padding: 20px;
+}
+
+.msc-filter-option-wrapper {
+    display: flex;
+    align-content: center;
+    justify-content: flex-end;
+    gap: 1rem;
+    flex-wrap: wrap;
+}
+
+/* ========================attandance chart */
+.msc-student-attandance-header-wrapper {
+    overflow-x: hidden;
+}
+
+.msc-student-attandance-head {
+    display: flex;
+    align-items: flex-end;
+    justify-content: space-between;
+}
+
+.msc-student-profile-badge {
+    border-radius: 12px;
+    padding: 15px;
+    background-color: #f1f3f5;
+    font-weight: 500;
+    text-align: center;
+    border-top: 4px solid;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    gap: 0.5rem;
+    box-shadow: 0 0 8px rgba(0, 0, 0, 0.1);
+}
+
+.msc-title,
+.msc-fee-title {
+    font-size: 16px;
+    font-weight: 600;
+}
+
+.msc-filter-select {
+    box-shadow: none !important;
+    border: 1px solid black;
+    width: 150px;
+}
+
+.msc-student-profile-badge span {
+    font-size: 16px;
+    font-weight: 700;
+}
+
+.msc-student-profile-badge i {
+    font-size: 30px;
+    color: #0379BE;
+}
+
+.msc-student-fee-badge {
+    border-radius: 10px;
+    padding: 15px;
+    box-shadow: 0 0 8px rgba(0, 0, 0, 0.1);
+    background: #fff;
+    border-top: 4px solid;
+    transition: 0.3s ease;
+}
+
+.msc-student-fee-badge i {
+    font-size: 24px;
+    display: block;
+    margin-bottom: 8px;
+}
+
+.msc-student-fee-badge span {
+    display: block;
+    font-weight: bold;
+    font-size: 18px;
+}
+
+.msc-student-fee-badge small {
+    display: block;
+    font-size: 16px;
+    color: #555;
+    font-weight: 400;
+}
+
+.msc-btn-primary {
+    background-color: #121335;
+    color: white;
+}
+
+.msc-btn-primary:hover {
+    border: 1px solid #121335;
+    color: #121335;
+    background: #fff;
+}
+
+.msc-filter-label,
+.msc-fee-select-label {
+    font-weight: 600;
+    font-size: 0.875rem;
+    background: #e7f1ff;
+    padding: 5px 10px;
+    display: inline-block;
+    margin-bottom: 5px;
+}
+
+.msc-fee-filter {
+    width: 130px;
+
+}
+
+.msc-attandance-wrapper-main {
+    box-shadow: rgba(99, 99, 99, 0.2) 0px 2px 8px 0px;
+    background-color: #fff;
+    padding: 20px;
+    border-radius: 15px;
+}
+
+.msc-filter-select,
+.msc-fee-filter {
+    border: 1px solid #777;
+    border-radius: 5px;
+    padding: 6px 10px;
+}
+
+.msc-fee-filter:focus {
+    box-shadow: none;
+    border: 1px solid black;
+}
+
+.msc-doctor-dasbord-main-dashboard-content {
+    background-color: #f5f7ff;
+    padding: 20px;
+}
+
+.msc-filter-option-wrapper {
+    display: flex;
+    align-content: center;
+    justify-content: flex-end;
+    gap: 1rem;
+    flex-wrap: wrap;
+}
+
+/* ========================attandance chart */
+.msc-student-report-chart-wrapper {
+    background-color: #f5f7ff;
+    font-family: 'Segoe UI', sans-serif;
+}
+
+.msc-student-report-chart-topcard {
+    background: linear-gradient(to right, #1a054a, #2a1751);
+    color: white;
+    border-radius: 1rem;
+    padding: 1.5rem;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    width: 100%;
+}
+
+.msc-student-report-chart-topcard h5 {
+    font-size: 1.3rem;
+    margin-bottom: 0.5rem;
+}
+
+.msc-student-report-chart-topcard p {
+    font-size: 1rem;
+    margin-bottom: 1rem;
+}
+
+.msc-student-report-chart-topcard .btn {
+    background-color: white;
+    color: #201a32;
+    font-weight: 600;
+    border-radius: 10px;
+    padding: 0.4rem 1rem;
+}
+
+.msc-student-report-chart-chartbox {
+    background: white;
+    border-radius: 1rem;
+    padding: 2rem;
+}
+
+
+.msc-student-report-chart-circle {
+    width: 100px;
+    height: 100px;
+    border-radius: 50%;
+    background: conic-gradient(#1a054a 0% 80%, #1c1c29a8 80% 100%);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin: auto;
+    font-weight: bold;
+    font-size: 1.2rem;
+    color: white;
+}
+
+.msc-student-report-chart-circle span {
+    margin-top: 20px;
+}
+
+
+
+.msc-student-report-chart-issue-bar {
+    height: 6px;
+    border-radius: 10px;
+    margin-top: 0.3rem;
+}
+
+
+
+.msc-filter:focus {
+    box-shadow: none;
+    border: 1px solid black;
+}
+
+.msc-bar-scroll-wrapper {
+    overflow-x: auto;
+    padding-bottom: 1rem;
+    width: 100%;
+}
+
+.msc-bar-scroll-wrapper .msc-student-report-chart-bar-row {
+    display: flex;
+    justify-content: space-between;
+    align-items: end;
+}
+
+.msc-attdance-sub-title {
+    font-size: 16px;
+    font-weight: 400;
+}
+
+.msc-attdance-title {
+    font-size: 16px;
+    font-weight: 700;
+}
+
+.msc-sudent-attandance-wrapper {
+    border-left: 3px solid black;
+    height: 30px;
+}
+
+.msc-filter {
+    border: 1px solid black;
+}
+
+.msc-stu-img-wrapper {
+    width: 150px;
+    height: 150px;
+}
+
+.msc-stu-img-wrapper img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+
+.msc-btn-outline-primary {
+    box-shadow: rgba(99, 99, 99, 0.2) 0px 2px 8px 0px;
+    padding: 4px 10px;
+    font-size: 1rem;
+    transition: all 0.4s ease;
+    background: #1a054a;
+    color: white;
+    font-weight: 500;
+}
+
+.msc-btn-outline-primary:hover {
+    transform: translate(-5px);
+
+    transition: all 0.4s ease;
+    border: 1px solid #1a054a;
+
+}
+
+.msc-report-wrapepr {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    justify-content: flex-start;
+
+}
+
+.msc-modol-sutduent-body {
+    display: flex;
+    align-items: center;
+    gap: 1rem;
+    width: 100%;
+}
+
+
+/* right side card deisng===========fee */
+.msc-studet-right-side-card {
+    background: #fff;
+    border-radius: 16px;
+    box-shadow: 0 2px 10px rgba(0, 0, 0, 0.06);
+    padding: 20px;
+    text-align: center;
+    transition: all 0.3s ease;
+    margin-bottom: 10px;
+}
+
+
+.msc-studet-right-side-icon {
+    width: 60px;
+    height: 80px;
+    margin: 0 auto 10px;
+}
+
+.msc-studet-right-side-icon img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+.msc-studet-right-side-amount {
+    font-size: 24px;
+    font-weight: bold;
+    color: #000;
+}
+
+.msc-studet-right-side-label {
+    font-size: 1rem;
+    color: #00000097;
+    font-weight: 500;
+}
+
+.msc-studet-right-side-section {
+    padding: 20px;
+}
+
+.msc-studet-right-side-heading {
+    font-weight: 600;
+    font-size: 18px;
+    margin-bottom: 20px;
+}
+
+.msc-filter-option-wrapper>div {
+    margin-bottom: 10px;
+}
+
+.msc-filter {
+    border: 1px solid black;
+}
+
+.msc-filter:focus {
+    box-shadow: none;
+    border: 2px solid black;
+}
+
+.msc-filter-btn {
+    padding: 4px 10px;
+    background-color: #121335;
+    color: white;
+}
+
+
+
+/* =====================================attadance-table report ==========*/
+
+.msc-student-attandance-table-tablebox {
+    box-shadow: 0 0 12px rgba(0, 0, 0, 0.1);
+    padding: 20px 15px;
+    border-radius: 10px;
+    background-color: #fff;
+}
+
+.msc-student-attandance-table-attdance-title {
+    font-size: 20px;
+    font-weight: 600;
+}
+
+.msc-student-attandance-table-attdance-sub-title {
+    color: #888;
+}
+
+.msc-student-attandance-table-filter {
+    min-width: 100px;
+    border: 1px solid #000;
+    padding: 0.375rem 0.75rem;
+    border-radius: 0.25rem;
+    background-color: #fff;
+    color: #000;
+}
+
+.msc-student-attandance-table-filter:focus {
+    box-shadow: none;
+    border: 2px solid black;
+}
+
+.msc-student-attandance-table-report-heading {
+    font-weight: 600;
+    font-size: 18px;
+    margin-bottom: 16px;
+}
+
+.msc-student-attandance-table-table {
+    border-collapse: separate;
+    border-spacing: 0;
+    width: 100%;
+    background-color: #fff;
+    box-shadow: 0 0 12px rgba(0, 0, 0, 0.1);
+    border-radius: 8px;
+    overflow: hidden;
+}
+
+
+.msc-student-attandance-table-table th,
+.msc-student-attandance-table-table td {
+    text-align: center;
+    vertical-align: middle;
+    padding: 12px 15px;
+    border-bottom: 1px solid #e0e0e0;
+    font-size: 14px;
+    color: #333;
+    box-shadow: 0 0 10px rgba(0, 0, 0, 0.05);
+}
+
+.msc-student-attandance-table-table thead th {
+    background-color: #121335;
+    color: #fff;
+    font-weight: 600;
+    text-transform: uppercase;
+    letter-spacing: 0.05em;
+}
+
+.msc-student-attandance-table-table tbody tr:hover {
+    background-color: #f1f9ff;
+    cursor: pointer;
+}
+
+.msc-student-attandance-table-wrapper {
+    text-align: left;
+}
+
+.msc-student-attandance-table-top-report {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 1rem;
+    flex-wrap: nowrap;
+    margin-bottom: 0.5rem;
+    padding-bottom: 1rem;
+    border-bottom: 1px solid #333;
+}
+
+.msc-student-attandance-table-top-left-wrapper {
+    display: flex;
+    gap: 1.5rem;
+    min-width: 200px;
+    flex-wrap: nowrap;
+}
+
+.msc-student-attandance-table-top-report>.d-flex {
+    flex-wrap: nowrap !important;
+    gap: 0.5rem;
+}
+
+.attendance-high {
+    background-color: #d4edda !important;
+}
+
+.attendance-medium {
+    background-color: #fff3cd !important;
+}
+
+.attendance-low {
+    background-color: #f8d7da !important;
+}
+
+.table-responsive {
+    overflow-x: auto;
+    -webkit-overflow-scrolling: touch;
+    border-radius: 8px;
+    box-shadow: 0 0 12px rgba(0, 0, 0, 0.05);
+}
+
+.msc-student-attandance-table-filter-option-top {
+    display: flex;
+    gap: 1rem;
+    flex-wrap: nowrap;
+}
+
+/* ==end */
+
+/* ===========right fee table============= */
+.msc-left-top-fee-header {
+    padding: 24px 10px;
+    background-color: white;
+    box-shadow: 0 0 10px rgba(0, 0, 0, 0.05);
+    border-radius: 10px;
+}
+
+.msc-studet-fee-table {
+    width: 100%;
+    border-collapse: separate;
+    border-spacing: 0 10px;
+}
+
+.msc-studet-fee-table thead th {
+    background-color: #f8f9fa;
+    text-align: center;
+    padding: 12px;
+    font-weight: 600;
+    border: none;
+}
+
+.msc-studet-fee-table tbody td {
+    text-align: center;
+    vertical-align: middle;
+    padding: 15px;
+    background-color: #ffffff;
+    border-radius: 8px;
+    box-shadow: 0 0 10px rgba(0, 0, 0, 0.05);
+    border: none;
+    font-weight: bold;
+}
+
+.msc-studet-fee-table tbody tr.selected td {
+    background-color: #e8f5ff;
+    font-weight: bold;
+}
+
+.msc-studet-fee-type {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 8px;
+}
+
+.msc-studet-fee-icon {
+    width: 30px;
+    height: 30px;
+    object-fit: contain;
+}
+
+/* end */
+/* mobile respnsive */
+
+
+@media (max-width: 767px) {
+    .msc-student-report-chart-wrapper {
+        padding: 10px !important;
+    }
+
+    .msc-student-report-chart-topcard p {
+        font-size: 12px !important;
+    }
+
+    /* ===========right fee table */
+    .msc-student-attandance-table-filter option {
+        font-size: 12px !important;
+    }
+
+    .msc-student-attandance-table-attdance-sub-title {
+        font-size: 12px !important;
+    }
+
+    .msc-student-attandance-table-top-left-wrapper {
+        gap: 1rem !important;
+    }
+
+    .msc-student-attandance-table-tablebox {
+        padding: 10px;
+    }
+
+    .msc-student-attandance-table-table tr {
+        text-align: left !important;
+    }
+
+    .msc-student-attandance-table-table thead {
+        display: none;
+    }
+
+    .msc-student-attandance-table-table tr {
+        display: block;
+        border: 1px solid #dee2e6;
+        border-radius: 0.5rem;
+        padding: 10px;
+    }
+
+    .msc-student-attandance-table-table td {
+        display: flex;
+        justify-content: space-between;
+        padding: 12px;
+        border: none;
+        border-bottom: 1px solid #ddd;
+        box-shadow: 0 0 10px rgba(0, 0, 0, 0.05);
+
+    }
+
+    .msc-student-attandance-table-table td::before {
+        content: attr(data-label);
+        font-weight: 600;
+        flex: 1;
+        color: #333;
+        text-align: left;
+    }
+
+    .msc-student-attandance-table-table td:last-child {
+        border-bottom: none;
+    }
+
+    .msc-student-attandance-table-top-report {
+        overflow-x: auto;
+    }
+
+    .msc-student-attandance-table-top-report>.d-flex {
+        flex-wrap: nowrap !important;
+    }
+
+    .msc-student-attandance-table-filter {
+        min-width: 80px;
+        flex-shrink: 0;
+
+    }
+
+    .msc-student-attandance-table-filter-option-top {
+        display: flex;
+        flex-direction: column !important;
+        gap: 0.5rem !important;
+
+    }
+
+    /* =================attandance table============ */
+
+    /* ========student attandance */
+    .msc-filter-option-wrapper {
+        justify-content: center !important;
+    }
+
+    .msc-doctor-dasbord-main-content {
+        margin-top: 3rem !important;
+
+    }
+
+    .msc-doctor-dasbord-main-dashboard-content {
+        padding: 10px !important;
+    }
+
+    .msc-student-attandance-header-wrapper {
+        padding: 10px;
+    }
+
+    .msc-title,
+    .msc-fee-title {
+        text-align: center;
+        width: 100%;
+    }
+
+    .msc-right-side-top-wrapper {
+        flex-direction: column;
+        align-items: center !important;
+        gap: 1rem;
+    }
+
+    .msc-student-attandance-head,
+    .msc-student-fee-header {
+        flex-direction: row;
+        align-items: center !important;
+        align-items: center;
+    }
+
+    .msc-student-profile-badge,
+    .msc-student-fee-badge {
+        margin-bottom: 1.5rem;
+    }
+
+    /* =============side and header bar */
+    .msc-top-left-section {
+        width: 100% !important;
+        padding: 0 !important;
+    }
+
+    #msc-top-header-section {
+        width: 100% !important;
+    }
+
+    .msc-sidebar {
+        position: fixed;
+        top: 0;
+        left: -100%;
+        width: 70%;
+        height: 100%;
+        background-color: #fff;
+        z-index: 9999;
+        transition: left 0.3s ease-in-out;
+        overflow-y: auto;
+    }
+
+    .msc-sidebar.active {
+        left: 0;
+    }
+
+    .msc-top-header-wrapper {
+        justify-content: space-between;
+        align-items: center;
+        display: flex;
+    }
+
+    .msc-left-header {
+        display: flex;
+        align-items: center;
+        gap: 4rem;
+    }
+
+    .msc-right-section {
+        display: none;
+    }
+
+    .msc-top-header .msc-logo-text {
+        display: inline-block;
+        font-size: 20px;
+        font-weight: bold;
+        margin-left: 10px;
+        color: #000;
+    }
+
+    .msc-logo {
+        margin-left: 2rem;
+    }
+
+    .msc-logo-wrapper img {
+        height: 40px;
+    }
+
+    .msc-top-header .msc-logo {
+        display: flex;
+        align-items: center;
+    }
+
+    .msc-top-header {
+        padding: 10px;
+    }
+
+    .msc-main-dashboard-header-section-wrapper {
+        position: relative;
+    }
+
+}

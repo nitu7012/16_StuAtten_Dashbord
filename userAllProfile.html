@@ -1,0 +1,169 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Student Profile</title>
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+  <style>
+    body {
+      background-color: #fff5f7;
+      font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    }
+
+    .main-wrapper {
+      padding: 2rem 0;
+    }
+
+    .profile-card,
+    .details-card {
+      background-color: #ffffff;
+      border-radius: 12px;
+      padding: 20px;
+      box-shadow: 0 2px 10px rgba(255, 77, 109, 0.15);
+      margin-bottom: 20px;
+    }
+
+    .profile-image {
+      width: 120px;
+      height: 120px;
+      border-radius: 10px;
+      overflow: hidden;
+      border: 2px solid #e60039;
+      background-color: #fff;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      margin: 0 auto 1rem auto;
+    }
+
+    .profile-image img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+    }
+
+    .profile-name {
+      font-size: 1.5rem;
+      font-weight: 600;
+      color: #c50033;
+      text-align: center;
+    }
+
+    .detail-item {
+      padding: 10px 0;
+      border-bottom: 1px solid #f1f1f1;
+      text-align: left;
+    }
+
+    .detail-label {
+      font-weight: 600;
+      color: #b3002d;
+    }
+
+    .detail-value {
+      color: #6c757d;
+    }
+
+    .section-title {
+      font-size: 1.25rem;
+      font-weight: 600;
+      color: #e60039;
+      margin-bottom: 1rem;
+      border-bottom: 2px solid #ffd1da;
+      padding-bottom: 5px;
+    }
+
+    @media (max-width: 768px) {
+      .profile-image {
+        margin: auto;
+      }
+
+      .profile-name {
+        text-align: center;
+      }
+    }
+  </style>
+</head>
+
+<body>
+  <div class="container main-wrapper">
+    <div class="row">
+      <!-- Left Profile Column -->
+      <div class="col-md-3 col-12">
+        <div class="profile-card">
+          <div class="profile-image">
+            <img src="./assets/img/studimg.png" alt="Student Image">
+          </div>
+          <div class="profile-name">Randam Iams</div>
+
+          <div class="detail-item"><span class="detail-label">Email:</span> <span class="detail-value">random.kumari@example.com</span></div>
+          <div class="detail-item"><span class="detail-label">Mobile:</span> <span class="detail-value">+91 9876543210</span></div>
+          <div class="detail-item"><span class="detail-label">DOB:</span> <span class="detail-value">10 March 2000</span></div>
+          <div class="detail-item"><span class="detail-label">Gender:</span> <span class="detail-value">Female</span></div>
+          <div class="detail-item"><span class="detail-label">Marital Status:</span> <span class="detail-value">Single</span></div>
+        </div>
+      </div>
+
+      <!-- Right Details Column -->
+      <div class="col-md-9 col-12">
+        <div class="details-card">
+          <div class="section-title">Personal Details</div>
+          <div class="row">
+            <div class="col-md-3 col-6">
+              <div class="detail-item"><span class="detail-label">Height:</span> <span class="detail-value">5'4" (162 cm)</span></div>
+            </div>
+            <div class="col-md-3 col-6">
+              <div class="detail-item"><span class="detail-label">Weight:</span> <span class="detail-value">54 kg</span></div>
+            </div>
+            <div class="col-md-3 col-6">
+              <div class="detail-item"><span class="detail-label">Skin Tone:</span> <span class="detail-value">Fair</span></div>
+            </div>
+            <div class="col-md-3 col-6">
+              <div class="detail-item"><span class="detail-label">Religion:</span> <span class="detail-value">Hindu</span></div>
+            </div>
+            <div class="col-md-3 col-6">
+              <div class="detail-item"><span class="detail-label">Community:</span> <span class="detail-value">Kushwaha</span></div>
+            </div>
+            <div class="col-md-3 col-6">
+              <div class="detail-item"><span class="detail-label">Sect:</span> <span class="detail-value">OBC</span></div>
+            </div>
+            <div class="col-md-3 col-6">
+              <div class="detail-item"><span class="detail-label">Blood Group:</span> <span class="detail-value">O+</span></div>
+            </div>
+            <div class="col-md-3 col-6">
+              <div class="detail-item"><span class="detail-label">Profession:</span> <span class="detail-value">shlglgh</span></div>
+            </div>
+          </div>
+
+          <div class="section-title mt-4">Family Details</div>
+          <div class="row">
+            <div class="col-md-6 col-12">
+              <div class="detail-item"><span class="detail-label">Father's Name:</span> <span class="detail-value">Mr. Ramesh Kumar</span></div>
+              <div class="detail-item"><span class="detail-label">Mother's Name:</span> <span class="detail-value">Mrs. Sita Devi</span></div>
+              <div class="detail-item"><span class="detail-label">Father's Occupation:</span> <span class="detail-value">Farmer</span></div>
+              <div class="detail-item"><span class="detail-label">Mother's Occupation:</span> <span class="detail-value">Homemaker</span></div>
+              <div class="detail-item"><span class="detail-label">No. of Brothers:</span> <span class="detail-value">1</span></div>
+              <div class="detail-item"><span class="detail-label">Brother's Name:</span> <span class="detail-value">Raj Kumar</span></div>
+              <div class="detail-item"><span class="detail-label">Family Income:</span> <span class="detail-value">₹3,50,000</span></div>
+              <div class="detail-item"><span class="detail-label">Family Values:</span> <span class="detail-value">Traditional with modern outlook</span></div>
+            </div>
+            <div class="col-md-6 col-12">
+              <div class="detail-item"><span class="detail-label">No. of Sisters:</span> <span class="detail-value">2</span></div>
+              <div class="detail-item"><span class="detail-label">Sister's Name(s):</span> <span class="detail-value">Pooja Kumari, Meena Kumari</span></div>
+              <div class="detail-item"><span class="detail-label">Sister Married:</span> <span class="detail-value">Yes (Pooja Kumari)</span></div>
+              <div class="detail-item"><span class="detail-label">Husband's Name:</span> <span class="detail-value">Manoj Singh</span></div>
+              <div class="detail-item"><span class="detail-label">Husband's Occupation:</span> <span class="detail-value">Software Engineer</span></div>
+              <div class="detail-item"><span class="detail-label">Contact Number:</span> <span class="detail-value">+91 9876543210</span></div>
+              <div class="detail-item"><span class="detail-label">Email ID:</span> <span class="detail-value">nitu.familyinfo@example.com</span></div>
+              <div class="detail-item"><span class="detail-label">WhatsApp Number:</span> <span class="detail-value">+91 9876543210</span></div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</body>
+
+</html>
